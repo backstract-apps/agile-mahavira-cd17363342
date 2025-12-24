@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-mahavira-cd17363342-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: agile-mahavira-cd17363342
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
